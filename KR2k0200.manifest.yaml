@@ -1,0 +1,37 @@
+canonical_identifier: bkk:krp/KR2k0200/v1
+canonical_location: https://kanripo.org/bkk/KR2k0200/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 十三州記一卷
+  identifiers:
+    krp: KR2k0200
+  tags:
+    kr-categories: KR2k
+    tls-dates: dat04500
+  source:
+    repository: tls-texts
+    path: data/tls/KR2k0200.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 1, filename: KR2k0200_001.yaml, hash: 'sha256:e626f13feb7598ee2d47f16629e6a32171518055f71820ba49787414e87ae52f'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR2k0200_001.markers.yaml, hash: 'sha256:62e3144d344e99490957b46b298bd26d56fad1d0dbf695cddb725e9bf02f2a19'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR2k0200_CHANT_001-1a.1-h
+    span:
+    - body
+    - 0
+    - 349
+  label: 十三州記
+  type: section
+  level: 1
+hash: sha256:3d2cb95c6339ab1ea600129f1d7b7b3251f0ae94f3cf81cde44b425d142d083b
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

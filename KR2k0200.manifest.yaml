@@ -17,9 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 1, filename: KR2k0200_001.yaml, hash: 'sha256:e626f13feb7598ee2d47f16629e6a32171518055f71820ba49787414e87ae52f'}
+  - {seq: 1, filename: KR2k0200_001.yaml, hash: 'sha256:b5bef371d1bd99a080f9b58edf225cbded4b2793611f6642fea8636c639439c7'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR2k0200_001.markers.yaml, hash: 'sha256:62e3144d344e99490957b46b298bd26d56fad1d0dbf695cddb725e9bf02f2a19'}
+  - {seq: 1, role: markers, filename: assets/KR2k0200_001.markers.yaml, hash: 'sha256:58d58c8e819434996ca6ac9336163e14114da905c9ef35644f9af82f12917975'}
 table_of_contents:
 - ref:
     seq: 1
@@ -31,7 +31,4 @@ table_of_contents:
   label: 十三州記
   type: section
   level: 1
-hash: sha256:3d2cb95c6339ab1ea600129f1d7b7b3251f0ae94f3cf81cde44b425d142d083b
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:76fa52e88763fec4e92c99080d0b390ebbc6b520c0f3a683d40a503a233360bb

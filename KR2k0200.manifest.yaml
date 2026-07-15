@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR2k0200/v1
 canonical_location: https://kanripo.org/bkk/KR2k0200/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 十三州記一卷
   identifiers:
@@ -17,9 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 1, filename: KR2k0200_001.yaml, hash: 'sha256:b5bef371d1bd99a080f9b58edf225cbded4b2793611f6642fea8636c639439c7'}
+  - {seq: 1, filename: KR2k0200_001.yaml, hash: 'sha256:1fea46cb38f190cfb67ae2db65182d3eb8b6864867e26024df421d1d6ea821c1'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR2k0200_001.markers.yaml, hash: 'sha256:58d58c8e819434996ca6ac9336163e14114da905c9ef35644f9af82f12917975'}
+  - {seq: 1, role: markers, filename: assets/KR2k0200_001.markers.yaml, hash: 'sha256:46532e38e8b45e7c568c7d7428e3e97a290c81bc07efbe3208dc6bbaddf8dd73'}
 table_of_contents:
 - ref:
     seq: 1
@@ -31,4 +31,7 @@ table_of_contents:
   label: 十三州記
   type: section
   level: 1
-hash: sha256:76fa52e88763fec4e92c99080d0b390ebbc6b520c0f3a683d40a503a233360bb
+hash: sha256:12e617ad47a3b353677dc2c8551b17327656355aea52ad14f1d02385cd586dab
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
